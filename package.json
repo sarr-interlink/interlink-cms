@@ -8,6 +8,7 @@
     "start": "strapi start",
     "build": "strapi build",
     "strapi": "strapi",
+    "dev": "strapi develop",
     "deploy": "strapi deploy"
   },
   "devDependencies": {},
